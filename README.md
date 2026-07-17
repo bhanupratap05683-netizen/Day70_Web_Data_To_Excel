@@ -21,5 +21,9 @@ Build an automated pipeline that scrapes multi-page web data and exports it into
 - openpyxl
 
 ## Installation
-```bash
-pip install requests beautifulsoup4 pandas openpyxl
+
+```pip install requests beautifulsoup4 pandas openpyxl```
+
+## Files
+- Day70_Web_Data_to_Excel.py
+- market_quotes_report_2026-07-03.xlsx
